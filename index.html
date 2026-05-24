@@ -1,0 +1,2045 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Claro Costa Rica - Tipificaciones PRO</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+
+:root{
+--claro-red:#DA0812;
+--claro-dark:#97000b;
+--claro-light:#fff4f5;
+
+--bg:#0d1117;
+--card:#171c26;
+--card2:#1e2532;
+--text:#f4f7fb;
+--muted:#98a2b3;
+--border:#2b3445;
+--shadow:0 12px 35px rgba(0,0,0,.35);
+--accent-glow:rgba(218,8,18,.15);
+--theme-icon:"🌙";
+--theme-art:"🌙 ✨";
+--theme-float-1:"🌙";
+--theme-float-2:"✨";
+--theme-float-3:"⭐";
+--theme-float-4:"☁️";
+--theme-soft:rgba(255,255,255,.03);
+--theme-soft-border:rgba(255,255,255,.08);
+--theme-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 320 220'%3E%3Crect width='320' height='220' rx='28' fill='%230b1020'/%3E%3Ccircle cx='238' cy='58' r='34' fill='%23f8fafc'/%3E%3Ccircle cx='252' cy='50' r='34' fill='%230b1020'/%3E%3Cg fill='%23facc15' opacity='.9'%3E%3Ccircle cx='58' cy='44' r='3'/%3E%3Ccircle cx='110' cy='88' r='2.5'/%3E%3Ccircle cx='180' cy='36' r='2'/%3E%3Ccircle cx='260' cy='132' r='2.5'/%3E%3C/g%3E%3Cpath d='M0 168 C70 132 118 180 184 144 C238 116 276 142 320 112 L320 220 L0 220 Z' fill='%231e293b'/%3E%3C/svg%3E");
+}
+
+body.light,
+body.theme-claro{
+--bg:#f4f6fa;
+--card:#ffffff;
+--card2:#fdfdfd;
+--text:#1b1f28;
+--muted:#596273;
+--border:#dce3ef;
+--shadow:0 10px 30px rgba(0,0,0,.08);
+--accent-glow:rgba(218,8,18,.1);
+--theme-icon:"☀️";
+--theme-art:"☀️ 📄";
+--theme-float-1:"☀️";
+--theme-float-2:"📄";
+--theme-float-3:"✨";
+--theme-float-4:"📝";
+--theme-soft:rgba(218,8,18,.05);
+--theme-soft-border:rgba(218,8,18,.1);
+--theme-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 320 220'%3E%3Crect width='320' height='220' rx='28' fill='%23f8fafc'/%3E%3Ccircle cx='76' cy='64' r='34' fill='%23facc15'/%3E%3Cg stroke='%23facc15' stroke-width='8' stroke-linecap='round'%3E%3Cpath d='M76 12v18M76 98v18M24 64h18M110 64h18M39 27l13 13M100 88l13 13M113 27l-13 13M52 88l-13 13'/%3E%3C/g%3E%3Crect x='162' y='48' width='86' height='112' rx='12' fill='%23ffffff' stroke='%23dce3ef' stroke-width='4'/%3E%3Cpath d='M178 78h52M178 102h44M178 126h56' stroke='%23da0812' stroke-width='7' stroke-linecap='round' opacity='.75'/%3E%3C/svg%3E");
+}
+
+body.theme-neon{
+--claro-red:#22d3ee;
+--claro-dark:#7c3aed;
+--claro-light:#ecfeff;
+--bg:#090b18;
+--card:#111527;
+--card2:#171c32;
+--text:#f8fbff;
+--muted:#a5b4fc;
+--border:#334155;
+--shadow:0 14px 38px rgba(34,211,238,.12);
+--accent-glow:rgba(124,58,237,.2);
+--theme-icon:"⚡";
+--theme-art:"⚡ 🌙 ✨";
+--theme-float-1:"⚡";
+--theme-float-2:"🎮";
+--theme-float-3:"🕹️";
+--theme-float-4:"💿";
+--theme-soft:rgba(34,211,238,.1);
+--theme-soft-border:rgba(34,211,238,.22);
+--theme-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 320 220'%3E%3Crect width='320' height='220' rx='28' fill='%23090b18'/%3E%3Cpath d='M0 170 H320 M34 138 H286 M70 110 H250 M102 88 H218' stroke='%2322d3ee' stroke-width='3' opacity='.55'/%3E%3Cpath d='M160 68 L282 190 M160 68 L38 190' stroke='%237c3aed' stroke-width='3' opacity='.7'/%3E%3Crect x='102' y='54' width='116' height='70' rx='16' fill='%23111c36' stroke='%2322d3ee' stroke-width='5'/%3E%3Ccircle cx='132' cy='88' r='13' fill='%23f0abfc'/%3E%3Cpath d='M176 80h24M188 68v24' stroke='%2322d3ee' stroke-width='8' stroke-linecap='round'/%3E%3C/svg%3E");
+}
+
+body.theme-gatitos{
+--claro-red:#ff5c8a;
+--claro-dark:#ff8fb1;
+--claro-light:#fff4f8;
+--bg:#fff8fb;
+--card:rgba(255,255,255,.82);
+--card2:#fffafb;
+--text:#4b4453;
+--muted:#8a7180;
+--border:#ffd6e2;
+--shadow:0 12px 35px rgba(255,182,193,.18);
+--accent-glow:rgba(255,182,193,.18);
+--theme-icon:"🐱";
+--theme-art:"🐾 🐱 🐾";
+--theme-float-1:"🎀";
+--theme-float-2:"🐱";
+--theme-float-3:"🐾";
+--theme-float-4:"🧶";
+--theme-soft:rgba(255,182,193,.16);
+--theme-soft-border:rgba(255,182,193,.26);
+--theme-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 320 220'%3E%3Crect width='320' height='220' rx='28' fill='%23fff8fb'/%3E%3Cpath d='M0 168 C54 138 100 158 150 134 C218 102 262 134 320 98 L320 220 L0 220 Z' fill='%23ffd0e2'/%3E%3Cg fill='%23f472b6' opacity='.42'%3E%3Ccircle cx='54' cy='54' r='10'/%3E%3Ccircle cx='38' cy='70' r='7'/%3E%3Ccircle cx='70' cy='70' r='7'/%3E%3Ccircle cx='46' cy='86' r='6'/%3E%3Ccircle cx='62' cy='86' r='6'/%3E%3Ccircle cx='262' cy='62' r='10'/%3E%3Ccircle cx='246' cy='78' r='7'/%3E%3Ccircle cx='278' cy='78' r='7'/%3E%3Ccircle cx='254' cy='94' r='6'/%3E%3Ccircle cx='270' cy='94' r='6'/%3E%3C/g%3E%3Cpath d='M114 82 L92 50 L96 104 Z' fill='%23f9a8d4'/%3E%3Cpath d='M206 82 L228 50 L224 104 Z' fill='%23f9a8d4'/%3E%3Cellipse cx='160' cy='110' rx='66' ry='54' fill='%23ffffff' stroke='%23be185d' stroke-width='5'/%3E%3Cellipse cx='136' cy='106' rx='7' ry='10' fill='%232b1b24'/%3E%3Cellipse cx='184' cy='106' rx='7' ry='10' fill='%232b1b24'/%3E%3Cpath d='M158 120 q2 4 4 0' stroke='%23be185d' stroke-width='5' fill='none' stroke-linecap='round'/%3E%3Cpath d='M150 132 q10 10 20 0' stroke='%23be185d' stroke-width='4' fill='none' stroke-linecap='round'/%3E%3Cpath d='M104 122 h34M104 136 h34M216 122 h-34M216 136 h-34' stroke='%23be185d' stroke-width='4' stroke-linecap='round' opacity='.65'/%3E%3Ccircle cx='248' cy='160' r='20' fill='%23f472b6'/%3E%3Cpath d='M234 160 q18 -28 36 0' fill='none' stroke='%23be185d' stroke-width='5' stroke-linecap='round'/%3E%3C/svg%3E");
+}
+body.theme-sakura{
+--claro-red:#e11d48;
+--claro-dark:#7f1d1d;
+--claro-light:#fff7ed;
+--bg:#fffaf2;
+--card:#fffdf8;
+--card2:#fff3e7;
+--text:#2f1f1b;
+--muted:#8a5f55;
+--border:#f7c7b8;
+--shadow:0 14px 32px rgba(225,29,72,.12);
+--accent-glow:rgba(251,146,60,.14);
+--theme-icon:"🌸";
+--theme-art:"🌸 🏯 🍃";
+--theme-float-1:"🌸";
+--theme-float-2:"🍃";
+--theme-float-3:"🏯";
+--theme-float-4:"🍵";
+--theme-soft:rgba(251,146,60,.1);
+--theme-soft-border:rgba(225,29,72,.18);
+--theme-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 320 220'%3E%3Crect width='320' height='220' rx='28' fill='%23fffaf2'/%3E%3Ccircle cx='248' cy='54' r='30' fill='%23fecaca' opacity='.8'/%3E%3Cpath d='M0 170 C62 150 108 168 166 142 C224 116 264 132 320 106 L320 220 L0 220 Z' fill='%23fde2d5'/%3E%3Cpath d='M34 158 C94 112 132 86 178 34' stroke='%237f1d1d' stroke-width='8' fill='none' stroke-linecap='round'/%3E%3Cpath d='M106 106 C134 94 164 76 198 48' stroke='%237f1d1d' stroke-width='5' fill='none' stroke-linecap='round' opacity='.82'/%3E%3Cg fill='%23e11d48'%3E%3Cg transform='translate(92 112)'%3E%3Cellipse rx='11' ry='6' transform='rotate(0)'/%3E%3Cellipse rx='11' ry='6' transform='rotate(72)'/%3E%3Cellipse rx='11' ry='6' transform='rotate(144)'/%3E%3Cellipse rx='11' ry='6' transform='rotate(216)'/%3E%3Cellipse rx='11' ry='6' transform='rotate(288)'/%3E%3Ccircle r='3' fill='%23fbbf24'/%3E%3C/g%3E%3Cg transform='translate(150 78)'%3E%3Cellipse rx='10' ry='5.5' transform='rotate(0)'/%3E%3Cellipse rx='10' ry='5.5' transform='rotate(72)'/%3E%3Cellipse rx='10' ry='5.5' transform='rotate(144)'/%3E%3Cellipse rx='10' ry='5.5' transform='rotate(216)'/%3E%3Cellipse rx='10' ry='5.5' transform='rotate(288)'/%3E%3Ccircle r='3' fill='%23fbbf24'/%3E%3C/g%3E%3Cg transform='translate(210 52)'%3E%3Cellipse rx='9' ry='5' transform='rotate(0)'/%3E%3Cellipse rx='9' ry='5' transform='rotate(72)'/%3E%3Cellipse rx='9' ry='5' transform='rotate(144)'/%3E%3Cellipse rx='9' ry='5' transform='rotate(216)'/%3E%3Cellipse rx='9' ry='5' transform='rotate(288)'/%3E%3Ccircle r='2.5' fill='%23fbbf24'/%3E%3C/g%3E%3C/g%3E%3Cpath d='M214 154 h54 l-9 -30 h-36 z' fill='%237f1d1d' opacity='.84'/%3E%3Cpath d='M206 124 h70 l-35 -24 z' fill='%23e11d48' opacity='.85'/%3E%3C/svg%3E");
+}
+
+body.theme-vacas{
+--claro-red:#111111;
+--claro-dark:#000000;
+--claro-light:#f4f4f5;
+--bg:#ffffff;
+--card:#ffffff;
+--card2:#f2f2f2;
+--text:#111111;
+--muted:#5f6368;
+--border:#b8b8b8;
+--shadow:0 14px 30px rgba(0,0,0,.16);
+--accent-glow:rgba(0,0,0,.12);
+--theme-icon:"🐄";
+--theme-art:"🐄 ◼ 🥛";
+--theme-float-1:"🐄";
+--theme-float-2:"◼";
+--theme-float-3:"🥛";
+--theme-float-4:"◻";
+--theme-soft:rgba(0,0,0,.1);
+--theme-soft-border:rgba(0,0,0,.22);
+--theme-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 320 220'%3E%3Crect width='320' height='220' rx='28' fill='%23ffffff'/%3E%3Cpath d='M0 168 C58 136 112 162 168 136 C224 110 270 130 320 96 L320 220 L0 220 Z' fill='%23d9d9d9'/%3E%3Cg fill='%23000000' opacity='.9'%3E%3Cellipse cx='54' cy='48' rx='26' ry='18' transform='rotate(-18 54 48)'/%3E%3Cellipse cx='254' cy='54' rx='30' ry='20' transform='rotate(22 254 54)'/%3E%3Cellipse cx='52' cy='126' rx='22' ry='16' transform='rotate(18 52 126)'/%3E%3C/g%3E%3Cellipse cx='160' cy='116' rx='78' ry='48' fill='%23ffffff' stroke='%23000000' stroke-width='5'/%3E%3Cpath d='M102 94 C126 72 150 84 142 112 C130 128 106 122 102 94 Z' fill='%23000000'/%3E%3Cpath d='M180 80 C214 76 230 98 212 124 C188 128 174 108 180 80 Z' fill='%23000000'/%3E%3Cpath d='M102 74 l-22 -22 l4 34 Z' fill='%23ffffff' stroke='%23000000' stroke-width='5'/%3E%3Cpath d='M218 74 l22 -22 l-4 34 Z' fill='%23ffffff' stroke='%23000000' stroke-width='5'/%3E%3Cellipse cx='160' cy='124' rx='36' ry='22' fill='%23e5e7eb' stroke='%23000000' stroke-width='4'/%3E%3Ccircle cx='146' cy='122' r='4' fill='%23000000'/%3E%3Ccircle cx='174' cy='122' r='4' fill='%23000000'/%3E%3Ccircle cx='134' cy='100' r='6' fill='%23000000'/%3E%3Ccircle cx='186' cy='100' r='6' fill='%23000000'/%3E%3Cpath d='M238 142 q34 4 44 -24' stroke='%23000000' stroke-width='6' fill='none' stroke-linecap='round'/%3E%3Cpath d='M74 176 h210' stroke='%23999999' stroke-width='8' stroke-linecap='round' opacity='.8'/%3E%3C/svg%3E");
+}
+body.theme-cosmico{
+--claro-red:#8b5cf6;
+--claro-dark:#312e81;
+--claro-light:#f5f3ff;
+--bg:#0c1024;
+--card:#151a34;
+--card2:#1d2444;
+--text:#f7f7ff;
+--muted:#b8b8e8;
+--border:#3a4272;
+--shadow:0 14px 38px rgba(139,92,246,.14);
+--accent-glow:rgba(139,92,246,.22);
+--theme-icon:"🪐";
+--theme-art:"🪐 🚀 ✨";
+--theme-float-1:"🪐";
+--theme-float-2:"🚀";
+--theme-float-3:"🌌";
+--theme-float-4:"⭐";
+--theme-soft:rgba(139,92,246,.12);
+--theme-soft-border:rgba(139,92,246,.24);
+--theme-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 320 220'%3E%3Crect width='320' height='220' rx='28' fill='%230c1024'/%3E%3Cg fill='%23f8fafc'%3E%3Ccircle cx='48' cy='42' r='2.5'/%3E%3Ccircle cx='88' cy='104' r='2'/%3E%3Ccircle cx='258' cy='62' r='2.5'/%3E%3Ccircle cx='282' cy='142' r='2'/%3E%3C/g%3E%3Ccircle cx='150' cy='98' r='45' fill='%238b5cf6'/%3E%3Cellipse cx='150' cy='98' rx='76' ry='18' fill='none' stroke='%23f0abfc' stroke-width='8' transform='rotate(-18 150 98)'/%3E%3Cpath d='M218 142 l36 -18 -18 36 -8 -10 -20 20 -10 -10 20 -20z' fill='%235eead4'/%3E%3C/svg%3E");
+}
+
+body.theme-bosque{
+--claro-red:#8a6f3f;
+--claro-dark:#35411f;
+--claro-light:#f4f1e8;
+--bg:#1d2418;
+--card:#2b3322;
+--card2:#364029;
+--text:#f7f2e6;
+--muted:#c6b89b;
+--border:#5d6645;
+--shadow:0 16px 42px rgba(53,65,31,.28);
+--accent-glow:rgba(138,111,63,.24);
+--theme-icon:"🍄";
+--theme-art:"🍄 🌿 ☕";
+--theme-float-1:"🍄";
+--theme-float-2:"🌿";
+--theme-float-3:"☕";
+--theme-float-4:"🍂";
+--theme-soft:rgba(138,111,63,.14);
+--theme-soft-border:rgba(198,184,155,.22);
+--theme-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 320 220'%3E%3Crect width='320' height='220' rx='28' fill='%231d2418'/%3E%3Cpath d='M0 158 C52 130 88 160 136 132 C196 98 242 132 320 88 L320 220 L0 220 Z' fill='%2335411f'/%3E%3Cg fill='%235d6645'%3E%3Cpath d='M54 144 l28 -72 28 72z'/%3E%3Cpath d='M190 146 l34 -92 34 92z'/%3E%3C/g%3E%3Crect x='112' y='120' width='48' height='42' rx='10' fill='%238a6f3f'/%3E%3Cpath d='M108 120 h56 v12 a28 28 0 0 1 -56 0z' fill='%23c6b89b'/%3E%3Cpath d='M166 130 h18 a16 16 0 0 1 0 32 h-18' fill='none' stroke='%238a6f3f' stroke-width='8'/%3E%3Ccircle cx='76' cy='156' r='18' fill='%23d97706'/%3E%3Crect x='70' y='154' width='12' height='28' rx='5' fill='%23f4f1e8'/%3E%3C/svg%3E");
+}
+
+body.theme-aurora{
+--claro-red:#5eead4;
+--claro-dark:#4338ca;
+--claro-light:#ecfeff;
+--bg:#07111f;
+--card:#102035;
+--card2:#152a45;
+--text:#f1fffb;
+--muted:#a7f3d0;
+--border:#23536b;
+--shadow:0 16px 42px rgba(94,234,212,.14);
+--accent-glow:rgba(94,234,212,.24);
+--theme-icon:"🌌";
+--theme-art:"🌌 🧊 ✨";
+--theme-float-1:"🌌";
+--theme-float-2:"🧊";
+--theme-float-3:"✨";
+--theme-float-4:"💚";
+--theme-soft:rgba(94,234,212,.11);
+--theme-soft-border:rgba(94,234,212,.24);
+--theme-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 320 220'%3E%3Crect width='320' height='220' rx='28' fill='%2307111f'/%3E%3Cpath d='M24 118 C72 46 126 162 176 68 C218 -8 260 92 298 34' fill='none' stroke='%235eead4' stroke-width='18' stroke-linecap='round' opacity='.75'/%3E%3Cpath d='M12 148 C76 92 112 180 178 112 C232 56 276 116 314 74' fill='none' stroke='%238b5cf6' stroke-width='14' stroke-linecap='round' opacity='.55'/%3E%3Cpath d='M0 174 C80 132 130 168 188 142 C242 118 278 136 320 112 L320 220 L0 220 Z' fill='%23102035'/%3E%3Ccircle cx='74' cy='54' r='3' fill='%23f1fffb'/%3E%3Ccircle cx='252' cy='88' r='2.5' fill='%23f1fffb'/%3E%3C/svg%3E");
+}
+
+body.theme-lava{
+--claro-red:#fb923c;
+--claro-dark:#7f1d1d;
+--claro-light:#fff7ed;
+--bg:#1c0f0b;
+--card:#2a1711;
+--card2:#3a2015;
+--text:#fff7ed;
+--muted:#fdba74;
+--border:#7c2d12;
+--shadow:0 16px 42px rgba(251,146,60,.16);
+--accent-glow:rgba(251,146,60,.26);
+--theme-icon:"🌋";
+--theme-art:"🌋 🔥 ✨";
+--theme-float-1:"🌋";
+--theme-float-2:"🔥";
+--theme-float-3:"🧡";
+--theme-float-4:"✨";
+--theme-soft:rgba(251,146,60,.12);
+--theme-soft-border:rgba(251,146,60,.24);
+--theme-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 320 220'%3E%3Crect width='320' height='220' rx='28' fill='%231c0f0b'/%3E%3Cpath d='M0 176 L72 96 L126 176 Z' fill='%233a2015'/%3E%3Cpath d='M104 176 L190 60 L286 176 Z' fill='%237f1d1d'/%3E%3Cpath d='M190 60 L166 120 L198 106 L184 156 L228 96 Z' fill='%23fb923c'/%3E%3Cpath d='M0 178 C62 164 102 196 154 174 C212 150 250 178 320 156 L320 220 L0 220 Z' fill='%23fb923c' opacity='.75'/%3E%3Ccircle cx='252' cy='48' r='18' fill='%23fed7aa' opacity='.85'/%3E%3C/svg%3E");
+}
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:'Inter',sans-serif;
+background:
+radial-gradient(circle at top right, var(--accent-glow), transparent 25%),
+radial-gradient(circle at bottom left, var(--theme-soft), transparent 22%),
+var(--bg);
+color:var(--text);
+padding:22px;
+transition:.25s;
+overflow-x:hidden;
+position:relative;
+}
+
+body::before{
+content:var(--theme-art);
+position:fixed;
+right:24px;
+top:110px;
+font-size:118px;
+font-weight:700;
+line-height:1.05;
+letter-spacing:12px;
+opacity:.09;
+pointer-events:none;
+z-index:0;
+filter:saturate(1.15);
+}
+
+body::after{
+content:"";
+position:fixed;
+left:22px;
+top:118px;
+width:300px;
+height:206px;
+border-radius:28px;
+background-image:var(--theme-image);
+background-size:cover;
+background-position:center;
+box-shadow:var(--shadow);
+opacity:.2;
+pointer-events:none;
+z-index:0;
+border:1px solid var(--theme-soft-border);
+transform:rotate(-3deg);
+}
+
+.container{
+max-width:1500px;
+margin:auto;
+position:relative;
+z-index:1;
+}
+
+.theme-banner{
+display:flex;
+justify-content:center;
+gap:18px;
+font-size:38px;
+margin-bottom:18px;
+opacity:.88;
+filter:saturate(1.12);
+}
+
+.theme-banner span{
+display:inline-block;
+animation:floaty 5s ease-in-out infinite;
+}
+
+.theme-banner span::before{
+content:var(--theme-float-1);
+}
+
+.theme-banner span:nth-child(2)::before{content:var(--theme-float-2);}
+.theme-banner span:nth-child(3)::before{content:var(--theme-icon);}
+.theme-banner span:nth-child(4)::before{content:var(--theme-float-3);}
+.theme-banner span:nth-child(5)::before{content:var(--theme-float-4);}
+
+.theme-banner span:nth-child(2){animation-delay:.45s;}
+.theme-banner span:nth-child(3){animation-delay:.9s;}
+.theme-banner span:nth-child(4){animation-delay:1.35s;}
+.theme-banner span:nth-child(5){animation-delay:1.8s;}
+
+.theme-float{
+position:fixed;
+font-size:42px;
+opacity:.13;
+pointer-events:none;
+z-index:0;
+animation:floaty 5.5s ease-in-out infinite;
+}
+
+.theme-float::before{
+content:var(--theme-float-1);
+}
+
+.theme-float.one{top:92px;left:25px;}
+.theme-float.two{top:220px;right:30px;animation-delay:1s;}
+.theme-float.three{bottom:120px;left:40px;animation-delay:2s;}
+.theme-float.four{bottom:40px;right:60px;animation-delay:3s;}
+
+.theme-float.two::before{content:var(--theme-float-2);}
+.theme-float.three::before{content:var(--theme-float-3);}
+.theme-float.four::before{content:var(--theme-float-4);}
+
+@keyframes floaty{
+0%,100%{transform:translateY(0) rotate(0deg);}
+50%{transform:translateY(-12px) rotate(3deg);}
+}
+
+.signature-badge{
+position:fixed;
+right:20px;
+bottom:18px;
+z-index:20;
+padding:10px 14px;
+border-radius:999px;
+background:linear-gradient(135deg,var(--claro-dark),var(--claro-red));
+color:white;
+font-size:13px;
+font-weight:800;
+letter-spacing:.2px;
+box-shadow:var(--shadow);
+border:1px solid rgba(255,255,255,.28);
+opacity:.92;
+}
+
+.header{
+background:
+linear-gradient(135deg,var(--claro-dark),var(--claro-red));
+padding:28px;
+border-radius:28px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+gap:20px;
+margin-bottom:24px;
+box-shadow:var(--shadow);
+flex-wrap:wrap;
+position:relative;
+overflow:hidden;
+border:1px solid rgba(255,255,255,.22);
+}
+
+.header::after{
+content:var(--theme-icon);
+position:absolute;
+right:22px;
+bottom:-18px;
+font-size:64px;
+opacity:.16;
+pointer-events:none;
+}
+
+.header h1{
+font-size:34px;
+font-weight:800;
+color:white;
+}
+
+.header p{
+color:#ffe6e8;
+margin-top:6px;
+}
+
+.claro-logo{
+display:inline-flex;
+align-items:center;
+gap:10px;
+margin-top:14px;
+padding:9px 14px;
+border-radius:999px;
+background:white;
+color:#DA0812;
+box-shadow:0 8px 18px rgba(0,0,0,.16);
+font-weight:900;
+line-height:1;
+opacity:.96;
+transition:.2s;
+}
+
+.claro-logo-mark{
+font-size:28px;
+letter-spacing:-1px;
+}
+
+.claro-logo-country{
+font-size:11px;
+letter-spacing:.8px;
+text-transform:uppercase;
+color:#97000b;
+}
+
+.actions{
+display:flex;
+gap:12px;
+flex-wrap:wrap;
+}
+
+.btn{
+border:none;
+padding:14px 18px;
+border-radius:16px;
+font-weight:800;
+cursor:pointer;
+transition:.2s;
+}
+
+.btn:hover{
+transform:translateY(-2px);
+}
+
+.btn::after{
+content:" ✨";
+}
+
+.primary{
+background:white;
+color:var(--claro-red);
+}
+
+.secondary{
+background:rgba(255,255,255,.12);
+backdrop-filter:blur(6px);
+color:white;
+}
+
+.theme-picker{
+min-width:235px;
+width:auto;
+padding:14px 42px 14px 16px;
+border:none;
+border-radius:16px;
+background:rgba(255,255,255,.16);
+backdrop-filter:blur(6px);
+color:white;
+font-weight:800;
+cursor:pointer;
+}
+
+.theme-picker:focus{
+box-shadow:0 0 0 4px rgba(255,255,255,.22);
+}
+
+.theme-picker option{
+color:#1b1f28;
+background:white;
+}
+
+.grid{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:24px;
+}
+
+.card{
+background:var(--card);
+border:1px solid var(--border);
+border-radius:28px;
+padding:24px;
+box-shadow:var(--shadow);
+backdrop-filter:blur(10px);
+}
+
+.section-title{
+font-size:20px;
+font-weight:800;
+margin-bottom:18px;
+color:var(--claro-red);
+}
+
+.section-title::before{
+content:var(--theme-icon) " ";
+}
+
+.field{
+margin-bottom:18px;
+}
+
+label{
+display:block;
+margin-bottom:8px;
+font-weight:700;
+font-size:14px;
+}
+
+input,select,textarea{
+width:100%;
+padding:15px;
+border-radius:16px;
+border:1px solid var(--border);
+background:var(--card2);
+color:var(--text);
+font-size:15px;
+outline:none;
+transition:.2s;
+}
+
+input:focus,
+select:focus,
+textarea:focus{
+border-color:var(--claro-red);
+box-shadow:0 0 0 4px rgba(218,8,18,.12);
+}
+
+textarea{
+min-height:110px;
+resize:vertical;
+}
+
+.quick{
+display:flex;
+gap:10px;
+flex-wrap:wrap;
+margin-bottom:22px;
+}
+
+.quick button{
+border:none;
+padding:12px 18px;
+border-radius:999px;
+font-weight:800;
+cursor:pointer;
+transition:.2s;
+}
+
+.quick button:hover{
+transform:scale(1.03);
+}
+
+.quick button::before{
+content:var(--theme-icon) " ";
+}
+
+.green{
+background:rgba(0,200,120,.14);
+color:#21d07a;
+}
+
+.orange{
+background:rgba(255,166,0,.15);
+color:#ffb547;
+}
+
+.red{
+background:rgba(255,60,60,.15);
+color:#ff5b5b;
+}
+
+.preview{
+border:2px dashed var(--claro-red);
+border-radius:24px;
+padding:24px;
+background:
+linear-gradient(145deg,var(--theme-soft),transparent),
+linear-gradient(145deg,var(--card2),var(--card));
+min-height:540px;
+}
+
+.code{
+display:inline-flex;
+align-items:center;
+gap:10px;
+padding:10px 16px;
+border-radius:999px;
+background:var(--claro-red);
+color:white;
+font-weight:800;
+margin-bottom:20px;
+}
+
+.result{
+font-size:18px;
+line-height:1.8;
+font-weight:700;
+word-break:break-word;
+margin-bottom:24px;
+}
+
+.result::placeholder{
+color:var(--muted);
+opacity:.72;
+font-weight:700;
+}
+
+.badges{
+display:flex;
+gap:12px;
+flex-wrap:wrap;
+margin-bottom:24px;
+}
+
+.badge{
+padding:10px 14px;
+border-radius:999px;
+font-size:13px;
+font-weight:800;
+}
+
+.formacion{
+background:var(--card2);
+border:1px solid var(--border);
+border-radius:20px;
+padding:20px;
+}
+
+.step{
+padding:14px;
+border-radius:14px;
+margin-bottom:12px;
+background:var(--theme-soft);
+border:1px solid var(--theme-soft-border);
+}
+
+.step-title{
+font-size:12px;
+font-weight:800;
+opacity:.7;
+margin-bottom:5px;
+text-transform:uppercase;
+}
+
+.step-content{
+font-weight:700;
+line-height:1.6;
+}
+
+.counter{
+margin-top:8px;
+font-size:12px;
+opacity:.7;
+text-align:right;
+}
+
+.toast{
+position:fixed;
+right:20px;
+bottom:20px;
+background:#111;
+color:white;
+padding:16px 20px;
+border-radius:16px;
+font-weight:800;
+opacity:0;
+transform:translateY(15px);
+transition:.25s;
+z-index:999;
+}
+
+.toast.show{
+opacity:1;
+transform:translateY(0);
+}
+
+/* Ajustes visuales del tema Vacas */
+body.theme-vacas{
+background-color:#ffffff;
+background-image:
+url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='160' viewBox='0 0 240 160'%3E%3Cg fill='%23000000' fill-opacity='.24'%3E%3Cpath d='M24 38 C16 18 34 8 54 16 C76 24 72 52 52 62 C30 72 22 54 24 38 Z'/%3E%3Cpath d='M136 24 C156 10 182 22 178 46 C174 66 146 70 130 54 C116 40 120 32 136 24 Z'/%3E%3Cpath d='M78 112 C64 90 86 74 110 84 C132 94 130 122 108 134 C90 144 82 128 78 112 Z'/%3E%3Cpath d='M194 116 C178 102 188 80 208 80 C228 80 236 102 224 120 C214 136 202 128 194 116 Z'/%3E%3C/g%3E%3C/svg%3E"),
+linear-gradient(180deg,#ffffff 0%,#d9d9d9 100%);
+background-size:240px 160px,auto;
+color:#111111;
+}
+
+body.theme-vacas::before{
+content:"🐄 ◼ 🥛";
+top:110px;
+right:28px;
+font-size:72px;
+letter-spacing:8px;
+opacity:.09;
+filter:none;
+}
+
+body.theme-vacas::after{
+background-image:var(--theme-image);
+opacity:.26;
+border:2px solid rgba(0,0,0,.22);
+box-shadow:0 14px 30px rgba(0,0,0,.18);
+transform:rotate(-2deg);
+}
+
+body.theme-vacas .header{
+background:rgba(0,0,0,.58);
+backdrop-filter:blur(14px);
+border:1px solid rgba(255,255,255,.22);
+color:#f8fafc;
+box-shadow:0 16px 34px rgba(0,0,0,.24);
+}
+
+body.theme-vacas .header::after{
+content:"MOO";
+position:absolute;
+right:30px;
+bottom:10px;
+font-size:44px;
+font-weight:800;
+letter-spacing:4px;
+color:#ffffff;
+opacity:.08;
+}
+
+body.theme-vacas .header p{
+color:#f8fafc;
+}
+
+body.theme-vacas .secondary,
+body.theme-vacas .theme-picker{
+background:rgba(255,255,255,.82);
+border:1px solid rgba(0,0,0,.2);
+color:#111111;
+}
+
+body.theme-vacas .card{
+background:#ffffff;
+border:1px solid #b8b8b8;
+box-shadow:0 14px 30px rgba(0,0,0,.16);
+}
+
+body.theme-vacas .section-title{
+color:#111111;
+}
+
+body.theme-vacas .section-title::before,
+body.theme-vacas .quick button::before{
+content:"🐄 ";
+}
+
+body.theme-vacas input,
+body.theme-vacas select,
+body.theme-vacas textarea{
+background:#ffffff;
+border-color:#b8b8b8;
+color:#111111;
+}
+
+body.theme-vacas input:focus,
+body.theme-vacas select:focus,
+body.theme-vacas textarea:focus{
+border-color:#111111;
+box-shadow:0 0 0 4px rgba(0,0,0,.12);
+}
+
+body.theme-vacas .preview{
+border-color:#111111;
+background:linear-gradient(145deg,#ffffff,#eeeeee);
+}
+
+body.theme-vacas .code{
+background:linear-gradient(135deg,#000000,#343434);
+box-shadow:0 8px 18px rgba(0,0,0,.2);
+}
+
+body.theme-vacas .primary{
+background:linear-gradient(135deg,#ffffff,#eeeeee);
+color:#111111;
+}
+
+body.theme-vacas .step{
+background:#f2f2f2;
+border:1px solid #b8b8b8;
+}
+
+body.theme-vacas .toast{
+background:#000000;
+}
+/* Ajustes visuales del tema Sakura */
+body.theme-sakura{
+background:
+radial-gradient(circle at top left, rgba(251,191,36,.16), transparent 24%),
+linear-gradient(180deg,#fff7ed 0%,#fffaf2 58%,#fde2d5 100%);
+}
+
+body.theme-sakura::before{
+content:"🌸 🍃 🏯";
+top:92px;
+right:28px;
+font-size:96px;
+letter-spacing:10px;
+opacity:.075;
+filter:saturate(1.1);
+}
+
+body.theme-sakura::after{
+background-image:var(--theme-image);
+opacity:.24;
+border:1px solid rgba(225,29,72,.18);
+box-shadow:0 14px 34px rgba(225,29,72,.12);
+transform:rotate(2deg);
+}
+
+body.theme-sakura .header{
+background:linear-gradient(135deg,#7f1d1d,#e11d48 55%,#fb923c);
+border:1px solid rgba(255,247,237,.42);
+}
+
+body.theme-sakura .header::after{
+content:"花";
+position:absolute;
+right:32px;
+bottom:8px;
+font-size:78px;
+font-weight:800;
+opacity:.16;
+}
+
+body.theme-sakura .card{
+background:rgba(255,253,248,.9);
+border:1px solid #f7c7b8;
+box-shadow:0 14px 32px rgba(127,29,29,.1);
+}
+
+body.theme-sakura .section-title{
+color:#b91c1c;
+}
+
+body.theme-sakura .section-title::before{
+content:"🌸 ";
+}
+
+body.theme-sakura input,
+body.theme-sakura select,
+body.theme-sakura textarea{
+background:#fffdf8;
+border-color:#f7c7b8;
+color:#3b241f;
+}
+
+body.theme-sakura input:focus,
+body.theme-sakura select:focus,
+body.theme-sakura textarea:focus{
+border-color:#e11d48;
+box-shadow:0 0 0 4px rgba(225,29,72,.12);
+}
+
+body.theme-sakura .preview{
+border-color:#e11d48;
+background:
+linear-gradient(145deg,rgba(251,146,60,.12),transparent),
+linear-gradient(145deg,#fffdf8,#fff3e7);
+}
+
+body.theme-sakura .code{
+background:linear-gradient(135deg,#b91c1c,#e11d48);
+box-shadow:0 8px 18px rgba(185,28,28,.18);
+}
+
+body.theme-sakura .primary{
+background:linear-gradient(135deg,#fffdf8,#fff3e7);
+color:#b91c1c;
+}
+
+body.theme-sakura .step{
+background:rgba(255,243,231,.86);
+border:1px solid rgba(225,29,72,.14);
+}
+
+body.theme-sakura .quick button::before{
+content:"🌸 ";
+}
+/* Ajustes visuales del tema Gatitos */
+body.theme-gatitos{
+background:linear-gradient(180deg,#ffeef5 0%,#fff8fb 100%);
+color:#4b4453;
+}
+
+body.theme-gatitos::before{
+content:"🐾 🐱 🐾";
+top:12px;
+right:20px;
+font-size:26px;
+letter-spacing:4px;
+opacity:.18;
+filter:none;
+}
+
+body.theme-gatitos::after{
+background-image:var(--theme-image);
+opacity:.22;
+border:2px solid rgba(255,255,255,.6);
+box-shadow:0 12px 35px rgba(255,182,193,.2);
+}
+
+body.theme-gatitos .header{
+background:linear-gradient(135deg,#ff9fba,#ffc9d8);
+border:2px solid rgba(255,255,255,.5);
+overflow:hidden;
+}
+
+body.theme-gatitos .header::after{
+content:"ฅ^•ﻌ•^ฅ";
+position:absolute;
+right:28px;
+bottom:14px;
+font-size:42px;
+opacity:.22;
+}
+
+body.theme-gatitos .header h1{
+font-size:38px;
+text-shadow:0 4px 10px rgba(255,255,255,.3);
+}
+
+body.theme-gatitos .header p{
+color:white;
+font-weight:600;
+}
+
+body.theme-gatitos .card{
+background:rgba(255,255,255,.82);
+border:1px solid #ffd6e2;
+box-shadow:0 12px 35px rgba(255,182,193,.18);
+}
+
+body.theme-gatitos .section-title{
+color:#ff5c8a;
+}
+
+body.theme-gatitos .section-title::before,
+body.theme-gatitos .quick button::before{
+content:"🐾 ";
+}
+
+body.theme-gatitos input,
+body.theme-gatitos select,
+body.theme-gatitos textarea{
+background:#fffafb;
+border:1px solid #ffd6e2;
+color:#5a4d57;
+}
+
+body.theme-gatitos input:focus,
+body.theme-gatitos select:focus,
+body.theme-gatitos textarea:focus{
+border-color:#ff8fb1;
+box-shadow:0 0 0 4px rgba(255,143,177,.18);
+}
+
+body.theme-gatitos .preview{
+border:2px dashed #ff8fb1;
+background:linear-gradient(145deg,#fffafb,#fff0f5);
+}
+
+body.theme-gatitos .code{
+background:linear-gradient(135deg,#ff7aa2,#ffb6c1);
+box-shadow:0 8px 18px rgba(255,122,162,.25);
+}
+
+body.theme-gatitos .primary{
+background:linear-gradient(135deg,#fff,#ffe5ee);
+color:#ff5c8a;
+}
+
+body.theme-gatitos .secondary,
+body.theme-gatitos .theme-picker{
+background:rgba(255,255,255,.22);
+color:white;
+}
+
+body.theme-gatitos .step{
+background:#fff7fa;
+border:1px solid rgba(255,182,193,.18);
+}
+
+body.theme-gatitos .quick button{
+box-shadow:0 8px 16px rgba(255,182,193,.18);
+}
+
+body.theme-gatitos .toast{
+background:#ff8fb1;
+}
+@media(max-width:980px){
+
+.grid{
+grid-template-columns:1fr;
+}
+
+.header h1{
+font-size:27px;
+}
+
+body{
+padding:14px;
+}
+
+body::before{
+font-size:76px;
+right:10px;
+top:150px;
+letter-spacing:4px;
+}
+
+body::after{
+width:190px;
+height:130px;
+left:auto;
+right:10px;
+top:210px;
+opacity:.13;
+border-radius:20px;
+}
+
+.theme-banner{
+font-size:28px;
+gap:12px;
+margin-bottom:14px;
+}
+
+.theme-float{
+font-size:30px;
+opacity:.09;
+}
+
+.theme-float.one{left:8px;}
+.theme-float.two{right:8px;}
+.theme-float.three{left:14px;}
+.theme-float.four{right:18px;}
+
+.signature-badge{
+right:12px;
+bottom:12px;
+font-size:12px;
+padding:9px 12px;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="theme-float one"></div>
+<div class="theme-float two"></div>
+<div class="theme-float three"></div>
+<div class="theme-float four"></div>
+<div class="signature-badge">Brayden Quirós QA</div>
+
+<div class="toast" id="toast">
+✓ Tipificación copiada
+</div>
+
+<div class="container">
+
+<div class="theme-banner" aria-hidden="true">
+<span></span>
+<span></span>
+<span></span>
+<span></span>
+<span></span>
+</div>
+
+<div class="header">
+
+<div>
+<h1>Tipificaciones</h1>
+<p>Sistema inteligente de digitación y generación</p>
+<div class="claro-logo" aria-label="Claro Costa Rica">
+<span class="claro-logo-mark">Claro</span>
+<span class="claro-logo-country">Costa Rica</span>
+</div>
+</div>
+
+<div class="actions">
+<button class="btn primary" onclick="copiar()">Copiar</button>
+<button class="btn secondary" onclick="limpiar()">Limpiar</button>
+<select id="themeSelect" class="theme-picker" aria-label="Seleccionar tema">
+<option value="oscuro">🌙 Clasico oscuro</option>
+<option value="claro">☀️ Clasico claro</option>
+<option value="neon">⚡ Arcade neon</option>
+<option value="gatitos">🐱 Gatitos</option>
+<option value="sakura">🌸 Sakura</option>
+<option value="vacas">🐄 Vacas</option>
+<option value="cosmico">🪐 Cosmico</option>
+<option value="bosque">🍄 Bosque</option>
+<option value="aurora">🌌 Aurora boreal</option>
+<option value="lava">🌋 Lava</option>
+</select>
+</div>
+
+</div>
+
+<div class="grid">
+
+<div class="card">
+
+<div class="section-title">
+Filtros rápidos
+</div>
+
+<div class="quick">
+<button class="green" onclick="estado.value='Atendidos';cargarCategorias()">Atendidos</button>
+<button class="orange" onclick="estado.value='Devueltos';cargarCategorias()">Devueltos</button>
+<button class="red" onclick="estado.value='Rechazados';cargarCategorias()">Rechazados</button>
+</div>
+
+<div class="field" style="position:relative;">
+<label>Buscar tipificación</label>
+<input type="text" id="buscar" placeholder="Buscar por código, texto o categoría" autocomplete="off">
+<div id="suggestions" style="
+position:absolute;
+top:100%;
+left:0;
+right:0;
+background:var(--card);
+border:1px solid var(--border);
+border-radius:16px;
+margin-top:8px;
+overflow:hidden;
+z-index:100;
+display:none;
+box-shadow:var(--shadow);
+"></div>
+</div>
+
+<div class="field">
+<label>Estado</label>
+<select id="estado"></select>
+</div>
+
+<div class="field">
+<label>Categoría</label>
+<select id="categoria"></select>
+</div>
+
+<div class="field">
+<label>Tipificación</label>
+<select id="tipificacion"></select>
+</div>
+
+<div class="field">
+<label>Comentario adicional</label>
+<textarea id="comentario" placeholder="Agregar información adicional..."></textarea>
+<div class="counter">
+<span id="contador">0</span>/300
+</div>
+</div>
+
+</div>
+
+<div class="card">
+
+<div class="section-title">
+Visualización de tipificación
+</div>
+
+<div class="preview">
+
+<div class="code" id="codigo">
+---
+</div>
+
+<textarea class="result" id="resultadoEditable"
+style="
+width:100%;
+min-height:140px;
+background:transparent;
+border:none;
+outline:none;
+resize:vertical;
+font-size:18px;
+line-height:1.8;
+font-weight:700;
+color:var(--text);
+font-family:'Inter',sans-serif;
+margin-bottom:24px;
+"
+placeholder="Selecciona una tipificación"></textarea>
+
+<div class="badges">
+<div class="badge green" id="badgeEstado">
+Estado
+</div>
+
+<div class="badge orange" id="hora">
+00:00
+</div>
+</div>
+
+<div class="formacion">
+
+<div class="step">
+<div class="step-title">
+Estado seleccionado
+</div>
+<div class="step-content" id="stepEstado">
+-
+</div>
+</div>
+
+<div class="step">
+<div class="step-title">
+Categoría
+</div>
+<div class="step-content" id="stepCategoria">
+-
+</div>
+</div>
+
+<div class="step">
+<div class="step-title">
+Código generado
+</div>
+<div class="step-content" id="stepCodigo">
+-
+</div>
+</div>
+
+<div class="step">
+<div class="step-title">
+Tipificación base
+</div>
+<div class="step-content" id="stepTexto">
+-
+</div>
+</div>
+
+<div class="step">
+<div class="step-title">
+Comentario agregado
+</div>
+<div class="step-content" id="stepComentario">
+Sin comentario
+</div>
+</div>
+
+<div class="step">
+<div class="step-title">
+Resultado final
+</div>
+<div class="step-content" id="stepFinal">
+-
+</div>
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<script>
+
+const catalogo = {
+
+"Atendidos":{
+
+"VENTA_ATENDIDA":[
+{"codigo":"FIN01","texto":"Atendida / INTERACCION / ID CUSTOMER / ETA"}
+],
+
+"BACK_OFFICE":[
+{"codigo":"PRE08","texto":"Atendida/ Cliente si aplica, en espera de Plantilla de Formalización (Cliente nuevo)"},
+{"codigo":"PRE08","texto":"Atendida/ Cliente si aplica, en espera de Plantilla de Formalización (Masivo A (AAA))"},
+{"codigo":"PRE09","texto":"Atendida/ Cliente si aplica, VB por soporte comercial"},
+{"codigo":"BO01","texto":"Atendida/ Cliente mantiene servicio activo/desactivo sin facturas pendientes con segmentación (Cliente antiguo)"},
+],
+
+},
+
+"Devueltos":{
+
+"ADJUNTOS":[
+{"codigo":"FOR03","texto":"Devuelta/ Sin documentos adjuntos"},
+{"codigo":"FOR04","texto":"Devuelta/ Falta Documento de Identidad"},
+{"codigo":"FOR05","texto":"Devuelta/ Falta Foto Selfie"},
+{"codigo":"FOR10","texto":"Devuelta/ Adjuntos incompletos"},
+{"codigo":"FOR11","texto":"Devuelta/ Adjuntos inválidos"},
+{"codigo":"PRE11","texto":"Devuelta/ Visto bueno inválido"},
+{"codigo":"PRE12","texto":"Devuelta/ Compañeros/as, en base al comunicado presentado por Claro Costa Rica, no se pueden enviar capturas de pantalla, fotos de una pantalla a otra, fotocopias ni imágenes escaneadas, debe ser una foto directamente de la cédula original."},
+{"codigo":"PRE12","texto":"Devuelta/ Foto tipo selfie inválida"},
+{"codigo":"PRE13","texto":"Devuelta/ Documento de identidad diferente en foto tipo selfie"},
+],
+
+"DOCUMENTO_DE_IDENTIDAD":[
+{"codigo":"PRE01","texto":"Devuelta/ Documento ilegible"},
+{"codigo":"PRE02","texto":"Devuelta/ Documento no corresponde al formulario"},
+{"codigo":"PRE03","texto":"Devuelta/ Documento manipulado / Alterado / Editado"},
+{"codigo":"PRE04","texto":"Devuelta/ Documento vencido"},
+{"codigo":"PRE05","texto":"Devuelta/ Documento en mal estado"}
+],
+
+"INCONVENIENTE_EN_LLAMADA":[
+{"codigo":"CALL01","texto":"Devuelta/ Directo a buzón de voz"},
+{"codigo":"CALL02","texto":"Devuelta/ Se llama 3 veces, buzón de voz"},
+{"codigo":"CALL03","texto":"Devuelta/ Número incorrecto / no pertenece al titular"},
+{"codigo":"CALL04","texto":"Devuelta/ Reprogramación de llamada a las (indicar hora)"},
+{"codigo":"CALL05","texto":"Devuelta/ Reprogramación de llamada a día (indicar fecha)"},
+{"codigo":"CALL06","texto":"Devuelta/ Otros"},
+{"codigo":"CALL07","texto":"Devuelta/ No aprueba criterios de validación"},
+{"codigo":"CALL08","texto":"Devuelta/ Voz de tercero"},
+{"codigo":"CALL09","texto":"Devuelta/ Cliente corta llamada o se desconecta"},
+],
+
+"SISTEMAS":[
+
+{"codigo":"GES01","texto":"Devuelta/ En espera de activación de PIVOT"},
+{"codigo":"GES02","texto":"Devuelta/ En espera de ETA"},
+{"codigo":"GES06","texto":"Devuelta/ Error de sistemas, en espera de soporte"},
+{"codigo":"GES08","texto":"Devuelta/ Formulario fuera de horario de atención"},
+{"codigo":"GES09","texto":"Devuelta/ Sin servicio activo en CRM en 9.1"},
+],
+
+"QFLOW":[
+
+{"codigo":"QFW01","texto":"Devuelta/ Escalado a Qflow (Aprovisionamiento)"},
+{"codigo":"QFW02","texto":"Devuelta/ Escalado a Qflow (Error LogID)"},
+{"codigo":"QFW03","texto":"Devuelta/ Escalado a Qflow (No se refleja en ETA)"},
+{"codigo":"QFW04","texto":"Devuelta/ Escalado a Qflow (Fijo en Created)"},
+{"codigo":"QFW05","texto":"Devuelta/ Escalado a Qflow (Error de Gran Cuenta)"},
+{"codigo":"QFW06","texto":"Devuelta/ Escalado a Qflow (Error Letras Rojas)"},
+{"codigo":"QFW07","texto":"Devuelta/ Escalado a Qflow (Error Claro Video)"},
+{"codigo":"QFW08","texto":"Devuelta/ Escalado a Qflow (Validación de Factabilidad)"},
+{"codigo":"QFW09","texto":"Devuelta/ Escalado a Qflow (Orden en Cancelando)"},
+{"codigo":"QFW10","texto":"Devuelta/ Escalado a Qflow (Baja por alta)"},
+],
+
+"COORDENADAS":[
+{"codigo":"COO01","texto":"Devuelta/ Coordenadas incorrectas (Indicar Coordenadas)"},
+{"codigo":"COO02","texto":"Devuelta/ Coordenadas sin cobertura (Indicar Coordenadas)"},
+{"codigo":"COO03","texto":"Devuelta/ Cliente no ha enviado coordenadas"}
+],
+
+"FORMULARIO":[
+{"codigo":"FOR01","texto":"Devuelta/ Formulario borrador"},
+{"codigo":"VAL01","texto":"Devuelta/ Paquete incorrecto"},
+{"codigo":"VAL02","texto":"Devuelta/ LLenado de información incorrecta"},
+{"codigo":"VAL05","texto":"Devuelta/ Se requiere visto bueno para doble venta"},
+{"codigo":"GES03","texto":"Devuelta/ Correo incorrecto o genera error en claro video (indicar correo)"},
+{"codigo":"GES04","texto":"Devuelta/ Sim erróneo, incompleto o asociado a interacción (indicar sim)"},
+{"codigo":"GES07","texto":"Devuelta/ Código de vendedor inválido o incorrecto (indicar código)"},
+{"codigo":"FOR07","texto":"Devuelta/ Sin face ID / Biometric atendido"},
+],
+
+"CLIENTE":[
+{"codigo":"VAL04","texto":"Devuelta/ Cliente con mora"},
+{"codigo":"CLI01","texto":"Devuelta/ Cliente desiste"}
+],
+
+"BACK_OFFICE":[
+{"codigo":"CON01","texto":"Devuelta/ En espera de aceptación de contrato"},
+{"codigo":"CON02","texto":"Devuelta/ Pendiente respuesta de aceptación de contrato y envio de coordenadas"},
+{"codigo":"CON03","texto":"Devuelta/ En espera de coordenadas"},
+{"codigo":"PRE07","texto":"Devuelta/ En espera de respuesta de soporte comercial"},
+{"codigo":"PRE11","texto":"Devuelta/ Cliente si aplica para condonación de crédito / deberá pagar una diferencia de (¢indicar monto) ya que no cumple con los requisitos de limite de condonación"},
+{"codigo":"BO04","texto":"Devuelta/ La fotografía adjunta no puede tener flash ni iluminación que dificulte la visualización completa del documento"},
+{"codigo":"BO05","texto":"Devuelta/ Documento incompleto, se deben visualizar los 4 bordes del documento"},
+{"codigo":"BO06","texto":"Devuelta/ Documento con sombra, favor corregir para evitar devoluciones por soporte comercial"},
+{"codigo":"BO07","texto":"Devuelta/ cliente no aplica para condonacion de credito / ya que no cumple con los requisitos (financiado) para realizar el proceso / cliente en mora con saldo pendiente (¢indicar monto)"},
+{"codigo":"BO08","texto":"Devuelta/ cliente no aplica para condonacion de credito / ya que no cumple con los requisitos (antigüedad) para realizar el proceso / cliente en mora con saldo pendiente (¢indicar monto)"},
+],
+
+},
+
+"Rechazados":{
+
+"SOSPECHA_FRAUDE":[
+{"codigo":"FRD01","texto":"Rechazada/ Voz de un tercero"},
+{"codigo":"FRD02","texto":"Rechazada/ Datos personales incorrectos"},
+{"codigo":"FRD03","texto":"Rechazada/ No pasó los criterios de la llamada"},
+{"codigo":"FRD04","texto":"Rechazada/ No aparenta la edad del cliente"},
+{"codigo":"FRD05","texto":"Rechazada/ No reconoce los servicios del cliente"},
+{"codigo":"FRD06","texto":"Rechazada/ Cliente parece vendedor (llamada)"},
+{"codigo":"FRD07","texto":"Rechazada/ Cliente parece vendedor (WhatsApp)"},
+{"codigo":"FRD08","texto":"Rechazada/ Coordenadas sospechosas"},
+{"codigo":"FRD09","texto":"Rechazada/ Número de contacto pertenece a otro cliente"},
+{"codigo":"FRD10","texto":"Rechazada/ Email pertenece a otro cliente"},
+{"codigo":"FRD11","texto":"Rechazada/ Email sospechoso"},
+{"codigo":"FRD12","texto":"Rechazada/ Documentos adjuntos sospechosos"},
+{"codigo":"FRD13","texto":"Rechazada/ ETA Orden cerrada por sospecha de fraude"},
+{"codigo":"FRD14","texto":"Rechazada/ Venta no procedente"}
+],
+
+"FORMULARIO":[
+{"codigo":"FOR02","texto":"Rechazada/ Formulario repetido"},
+{"codigo":"FOR06","texto":"Rechazada/ Tipo de formulario incorrecto (Nacionalidad)"},
+{"codigo":"VAL06","texto":"Rechazada/ Se requiere Visto Bueno"},
+{"codigo":"GES05","texto":"Rechazada/ Orden de ETA pendiente"},
+{"codigo":"FOR08","texto":"Devuelta/ DTS no autorizado"},
+{"codigo":"FOR09","texto":"Devuelta/ Venta pertenece a otro DTS"},
+],
+
+"CLIENTE":[
+{"codigo":"CLI01","texto":"Rechazada/ Cliente desiste"},
+{"codigo":"VAL04","texto":"Rechazada/ Cliente con mora"}
+],
+
+"BACK_OFFICE":[
+{"codigo":"BO02","texto":"Rechazada/ Cliente con facturas pendientes las cuales no cuentan con el año de antigüedad o cuenta con financiado (indicar monto)"},
+{"codigo":"BO03","texto":"Rechazada/ Cliente no aplica para condonación de crédito ya que no cumple con los requisitos para realzar el proceso y mantiene restricción para la condonación (indicar monto)"}
+]
+
+
+}
+
+};
+
+const estado=document.getElementById('estado');
+const categoria=document.getElementById('categoria');
+const tipificacion=document.getElementById('tipificacion');
+const comentario=document.getElementById('comentario');
+const buscar=document.getElementById('buscar');
+const themeSelect=document.getElementById('themeSelect');
+
+const resultadoEditable =
+document.getElementById('resultadoEditable');
+let edicionManual = false;
+const THEME_STORAGE_KEY='braydenTemaSeleccionado';
+
+const emptyEstado=document.createElement('option');
+
+emptyEstado.value='';
+emptyEstado.textContent='Seleccionar estado';
+emptyEstado.selected=true;
+emptyEstado.disabled=true;
+
+estado.appendChild(emptyEstado);
+
+Object.keys(catalogo).forEach(e=>{
+
+const option=document.createElement('option');
+option.value=e;
+option.textContent=e;
+
+estado.appendChild(option);
+
+});
+
+function cargarCategorias(){
+
+categoria.innerHTML='';
+
+/* OPCIÓN VACÍA */
+const empty=document.createElement('option');
+empty.value='';
+empty.textContent='Seleccionar categoría';
+empty.selected=true;
+empty.disabled=true;
+
+categoria.appendChild(empty);
+
+Object.keys(catalogo[estado.value]).forEach(cat=>{
+
+const option=document.createElement('option');
+
+option.value=cat;
+option.textContent=cat.replaceAll('_',' ');
+
+categoria.appendChild(option);
+
+});
+
+tipificacion.innerHTML='';
+
+actualizarBadge();
+
+}
+
+function cargarTipificaciones(){
+
+tipificacion.innerHTML='';
+
+/* OPCIÓN VACÍA */
+const empty=document.createElement('option');
+empty.value='';
+empty.textContent='Seleccionar tipificación';
+empty.selected=true;
+empty.disabled=true;
+
+tipificacion.appendChild(empty);
+
+catalogo[estado.value][categoria.value]
+.forEach(item=>{
+
+const option=document.createElement('option');
+
+option.value=JSON.stringify(item);
+option.textContent=
+item.codigo + ' • ' + item.texto;
+
+tipificacion.appendChild(option);
+
+});
+
+}
+
+
+function filtrarBusqueda(){
+
+const texto=buscar.value.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
+
+const suggestions =
+document.getElementById('suggestions');
+
+suggestions.innerHTML='';
+
+if(texto.length===0){
+
+suggestions.style.display='none';
+return;
+
+}
+
+let resultados=[];
+
+/* BUSCA EN TODO EL CATÁLOGO */
+Object.keys(catalogo).forEach(est=>{
+
+Object.keys(catalogo[est]).forEach(cat=>{
+
+catalogo[est][cat].forEach(item=>{
+
+const searchable = (
+est + ' ' +
+cat.replaceAll('_',' ') + ' ' +
+item.codigo + ' ' +
+item.texto
+).normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
+
+if(searchable.includes(texto)){
+
+resultados.push({
+estado:est,
+categoria:cat,
+item:item
+});
+
+}
+
+});
+
+});
+
+});
+
+/* CREA SUGERENCIAS */
+resultados.forEach(data=>{
+
+const sug=document.createElement('div');
+
+sug.style.padding='14px';
+sug.style.cursor='pointer';
+sug.style.borderBottom='1px solid var(--border)';
+sug.style.fontWeight='700';
+
+sug.innerHTML =
+
+'<div style="font-size:12px;opacity:.7;margin-bottom:4px;">'
++
+data.estado
++
+' • '
++
+data.categoria.replaceAll('_',' ')
++
+'</div>'
+
++
+
+'<span style="color:var(--claro-red)">'
++
+data.item.codigo
++
+'</span> • '
++
+data.item.texto;
+
+sug.onclick=()=>{
+
+estado.value=data.estado;
+
+cargarCategorias();
+
+categoria.value=data.categoria;
+
+cargarTipificaciones();
+
+tipificacion.value=
+JSON.stringify(data.item);
+
+buscar.value =
+'[' + data.estado + '] '
++
+data.categoria.replaceAll('_',' ')
++
+' • '
++
+data.item.codigo
++
+' • '
++
+data.item.texto;
+
+suggestions.style.display='none';
+
+generar();
+
+};
+
+sug.onmouseenter=()=>{
+sug.style.background='rgba(218,8,18,.08)';
+};
+
+sug.onmouseleave=()=>{
+sug.style.background='transparent';
+};
+
+suggestions.appendChild(sug);
+
+});
+
+suggestions.style.display =
+resultados.length > 0
+? 'block'
+: 'none';
+
+}
+
+
+function generar(){
+
+if(!tipificacion.value)return;
+
+const item=JSON.parse(tipificacion.value);
+
+const horaActual =
+new Date().toLocaleTimeString('es-CR',{
+
+hour:'2-digit',
+minute:'2-digit',
+hour12:false
+
+});
+
+let texto='';
+
+if(categoria.value==='SOSPECHA_FRAUDE'){
+
+texto = 'Sospecha de fraude';
+
+if(comentario.value.trim()){
+
+texto +=
+' / ' + comentario.value.trim();
+
+}
+
+texto +=
+' / ' + horaActual;
+
+}
+
+else{
+
+texto=item.texto.replace(/^(Atendida|Devuelta|Rechazada)\s*\/\s*/,'');
+
+if(texto.includes('[HORA]')){
+
+texto=
+texto.replace('[HORA]',horaActual);
+
+}
+
+if(comentario.value.trim()){
+
+texto +=
+' / ' + comentario.value.trim();
+
+}
+
+texto += ' / ' + horaActual;
+
+}
+
+document.getElementById('codigo')
+.textContent=item.codigo;
+
+const resultadoEditable =
+document.getElementById('resultadoEditable');
+
+resultadoEditable.value = texto;
+
+document.getElementById('hora')
+.textContent=horaActual;
+
+document.getElementById('stepEstado')
+.textContent=estado.value;
+
+document.getElementById('stepCategoria')
+.textContent=
+categoria.value.replaceAll('_',' ');
+
+document.getElementById('stepCodigo')
+.textContent=item.codigo;
+
+document.getElementById('stepTexto')
+.textContent=item.texto;
+
+document.getElementById('stepComentario')
+.textContent=
+comentario.value.trim() || 'Sin comentario';
+
+document.getElementById('stepFinal')
+.textContent=texto;
+
+}
+
+function copiar(){
+
+const codigo =
+document.getElementById('codigo')
+.textContent;
+
+const resultado =
+document.getElementById('resultadoEditable')
+.value;
+
+navigator.clipboard.writeText(
+codigo + ' / ' + resultado
+);
+
+const toast =
+document.getElementById('toast');
+
+toast.classList.add('show');
+
+setTimeout(()=>{
+
+toast.classList.remove('show');
+
+},2000);
+
+}
+
+function limpiar(){
+
+buscar.value='';
+comentario.value='';
+
+document.getElementById('contador')
+.textContent='0';
+
+/* RESETEA LOS SELECTS */
+estado.selectedIndex = -1;
+categoria.innerHTML = '';
+tipificacion.innerHTML = '';
+
+/* LIMPIA VISUAL */
+document.getElementById('codigo')
+.textContent='---';
+
+document.getElementById('resultadoEditable')
+.value='';
+
+document.getElementById('stepEstado')
+.textContent='-';
+
+document.getElementById('stepCategoria')
+.textContent='-';
+
+document.getElementById('stepCodigo')
+.textContent='-';
+
+document.getElementById('stepTexto')
+.textContent='-';
+
+document.getElementById('stepComentario')
+.textContent='Sin comentario';
+
+document.getElementById('stepFinal')
+.textContent='-';
+
+document.getElementById('hora')
+.textContent='00:00';
+
+document.getElementById('badgeEstado')
+.textContent='Estado';
+
+document.getElementById('suggestions')
+.style.display='none';
+
+}
+
+function applyTheme(themeName){
+
+const selectedTheme =
+[
+'oscuro',
+'claro',
+'neon',
+'gatitos',
+'sakura',
+'vacas',
+'cosmico',
+'bosque',
+'aurora',
+'lava'
+].includes(themeName)
+? themeName
+: 'oscuro';
+
+document.body.classList.remove(
+'light',
+'theme-claro',
+'theme-neon',
+'theme-gatitos',
+'theme-sakura',
+'theme-vacas',
+'theme-cosmico',
+'theme-bosque',
+'theme-aurora',
+'theme-lava'
+);
+
+if(selectedTheme !== 'oscuro'){
+
+document.body.classList.add('theme-' + selectedTheme);
+
+}
+
+themeSelect.value=selectedTheme;
+
+}
+
+function loadTheme(){
+
+const savedTheme =
+localStorage.getItem(THEME_STORAGE_KEY) || 'oscuro';
+
+applyTheme(savedTheme);
+
+}
+
+function actualizarBadge(){
+
+const badge =
+document.getElementById('badgeEstado');
+
+badge.className='badge';
+
+if(estado.value==='Atendidos'){
+
+badge.classList.add('green');
+
+}
+
+else if(estado.value==='Devueltos'){
+
+badge.classList.add('orange');
+
+}
+
+else{
+
+badge.classList.add('red');
+
+}
+
+badge.textContent=estado.value;
+
+}
+
+estado.addEventListener(
+'change',
+()=>{
+
+cargarCategorias();
+filtrarBusqueda();
+
+}
+);
+
+categoria.addEventListener(
+'change',
+()=>{
+
+edicionManual = false;
+
+comentario.value='';
+
+document.getElementById('contador')
+.textContent='0';
+
+cargarTipificaciones();
+filtrarBusqueda();
+
+resultadoEditable.value='';
+
+}
+);
+
+tipificacion.addEventListener(
+'change',
+()=>{
+
+edicionManual = false;
+
+comentario.value='';
+
+document.getElementById('contador')
+.textContent='0';
+
+generar();
+
+}
+);
+
+buscar.addEventListener(
+'input',
+filtrarBusqueda
+);
+
+themeSelect.addEventListener(
+'change',
+()=>{
+
+applyTheme(themeSelect.value);
+localStorage.setItem(THEME_STORAGE_KEY, themeSelect.value);
+
+}
+);
+
+comentario.addEventListener(
+'input',
+()=>{
+
+document.getElementById('contador')
+.textContent=comentario.value.length;
+
+const resultadoEditable =
+document.getElementById('resultadoEditable');
+
+const horaActual =
+new Date().toLocaleTimeString('es-CR',{
+
+hour:'2-digit',
+minute:'2-digit',
+hour12:false
+
+});
+
+let texto =
+resultadoEditable.value;
+
+texto =
+texto.replace(/\s*\/\s*\d{2}:\d{2}$/,'');
+
+texto =
+texto.replace(/\s*\/\s*Comentario:.*$/,'');
+
+if(comentario.value.trim()){
+
+texto +=
+' / Comentario: ' +
+comentario.value.trim();
+
+}
+
+texto +=
+' / ' + horaActual;
+
+resultadoEditable.value = texto;
+
+document.getElementById('stepComentario')
+.textContent=
+comentario.value.trim() || 'Sin comentario';
+
+document.getElementById('stepFinal')
+.textContent=texto;
+
+}
+);
+
+document.addEventListener(
+'keydown',
+(e)=>{
+
+if(e.ctrlKey && e.key==='Enter'){
+
+copiar();
+
+}
+
+}
+);
+
+cargarCategorias();
+
+estado.selectedIndex = -1;
+
+loadTheme();
+
+</script>
+
+</body>
+</html>
